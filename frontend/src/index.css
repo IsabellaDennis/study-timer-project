@@ -1,0 +1,185 @@
+/* Reset + base */
+:root {
+  --bg: #6a5acd;
+  --card-bg: rgba(255,255,255,0.15);
+  --card-bg-strong: rgba(255,255,255,0.18);
+  --accent1: #ff416c;
+  --accent2: #ff4b2b;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg) !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff !important;
+  overflow-x: hidden;
+}
+
+/* FIXED BACKGROUND */
+body {
+  background: var(--bg) !important;
+}
+
+/* Page wrapper */
+.center-screen, .page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+  box-sizing: border-box;
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+/* Glass card */
+.glass-card, .card {
+  width: 380px;
+  max-width: 95%;
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  color: #ffffff !important;
+}
+
+/* Wide cards */
+.glass-card.wide, .card.wide {
+  width: 520px;
+  max-width: 95%;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255,255,255,0.85);
+  color: #222;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  background: linear-gradient(45deg, var(--accent1), var(--accent2));
+  transition: 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+/* SECONDARY BUTTON */
+button.secondary {
+  background: #ff4750 !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25) !important;
+}
+
+/* LOGOUT ICON */
+.logout-icon {
+  background: none !important;
+  border: none !important;
+  font-size: 30px !important;
+  color: #ffffff !important;
+  cursor: pointer;
+  padding: 5px;
+  text-shadow: 0 0 12px rgba(255,255,255,0.55);
+  transition: 0.25s ease;
+}
+
+.logout-icon:hover {
+  transform: scale(1.25);
+  text-shadow: 0 0 18px rgba(255,255,255,0.9);
+}
+
+
+/* TaskList Page card */
+.page-wrapper .card {
+  width: 520px;
+  max-width: 95%;
+  padding: 28px;
+}
+
+/* Task card */
+.task-card {
+  background: var(--card-bg-strong);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  text-align: left;
+  color: #ffffff !important;
+}
+
+/* Task header */
+.task-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff !important;
+}
+
+task-card small {
+  font-weight: 600;
+  opacity: 0.9;
+  font-size: 13px;
+  color: #ffffff !important;
+}
+
+/* Task buttons row */
+.task-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+}
+
+/* Task button sizes */
+.task-buttons button {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* EDIT BUTTON */
+.task-buttons .neutral {
+  background: linear-gradient(45deg, var(--accent1), var(--accent2)) !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25) !important;
+  padding: 8px 12px !important;
+}
+
+/* Responsive */
+@media (max-width: 540px) {
+  .task-buttons {
+    justify-content: center;
+    gap: 8px;
+  }
+  .task-card h3 { font-size: 16px; }
+  .glass-card.wide, .card.wide { 
+    width: 95%; 
+    padding: 20px; 
+  }
+}
